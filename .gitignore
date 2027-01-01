@@ -21,6 +21,9 @@ coverage/
 backend/data/
 backend/uploads/
 backend/backups/
+demo-data/
+demo-uploads/
+demo-backups/
 *.db
 *.db-shm
 *.db-wal

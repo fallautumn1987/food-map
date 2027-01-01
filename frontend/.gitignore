@@ -2,3 +2,8 @@ node_modules/
 dist/
 test-results/
 playwright-report/
+
+# 本地环境变量（含高德密钥，不提交）
+.env
+.env.*
+!.env.example
